@@ -1,0 +1,1069 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Darunday Manor · Tagbilaran City, Bohol (concept)</title>
+<meta name="description" content="Concept redesign: Darunday Manor, a sixteen-room pension house with an old world charm at the heart of Tagbilaran City, Bohol.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%232a1810'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%23b4472c'/%3E%3Cg stroke='%23d9b98a' stroke-width='2'%3E%3Cpath d='M16 2v5M16 25v5M2 16h5M25 16h5M6 6l3.5 3.5M22.5 22.5L26 26M6 26l3.5-3.5M22.5 9.5L26 6'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+html,body{background:#2a1810;margin:0}
+:root{
+  --wood:#2a1810; --wood-2:#3b2317; --wood-3:#4d3021;
+  --plaster:#f3e9d8; --plaster-2:#eadcc4; --plaster-3:#dfccad;
+  --clay:#b0442a; --clay-2:#c9613f; --clay-d:#7f2c1a;
+  --abaca:#c9a46f; --abaca-2:#e2c793; --abaca-d:#9c7a4a;
+  --ink:#2a1810; --ink-70:rgba(42,24,16,.78); --ink-55:rgba(42,24,16,.6);
+  --cream:#f6ecdb; --cream-70:rgba(246,236,219,.8); --cream-55:rgba(246,236,219,.62);
+  --line:rgba(42,24,16,.16); --line-c:rgba(246,236,219,.18);
+  --serif:"Cormorant Garamond",Georgia,"Times New Roman",serif;
+  --sans:"Instrument Sans",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;
+  --ease:cubic-bezier(.22,1,.36,1);
+  --col:min(1200px,100% - 2*clamp(16px,4vw,56px));
+  --r:6px;
+}
+*{box-sizing:border-box}
+body{font-family:var(--sans);color:var(--ink);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img,svg{display:block;max-width:100%}
+img{height:auto}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--clay-2);outline-offset:3px;border-radius:4px}
+.wrap{width:var(--col);margin-inline:auto}
+.sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.eyebrow{font:600 12px/1.2 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--clay)}
+h1,h2,h3{font-family:var(--serif);font-weight:600;margin:0;letter-spacing:-.01em}
+h2{font-size:clamp(38px,5.4vw,72px);line-height:1;color:var(--ink)}
+h2 em,h1 em{font-style:italic;font-weight:500;color:var(--clay)}
+p{margin:0}
+.lede{font-size:clamp(17px,1.5vw,19px);color:var(--ink-70);max-width:58ch}
+
+/* ribbon + nav */
+.ribbon{background:var(--clay-d);color:var(--cream);font:500 12.5px/1.35 var(--sans);text-align:center;padding:8px 16px;letter-spacing:.02em;position:relative;z-index:60}
+.nav{position:sticky;top:0;z-index:50;height:66px;display:flex;align-items:center;transition:background .35s,box-shadow .35s,color .35s;color:var(--cream)}
+.nav.solid{background:rgba(243,233,216,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);color:var(--ink);box-shadow:0 1px 0 var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:600 23px/1 var(--serif);letter-spacing:.01em;white-space:nowrap}
+.brand svg{width:28px;height:28px;flex:none}
+.links{display:flex;gap:clamp(14px,2vw,28px);list-style:none;margin:0;padding:0}
+.links a{text-decoration:none;font:500 14.5px/1 var(--sans);opacity:.85;padding:8px 0;position:relative}
+.links a::after{content:"";position:absolute;left:0;right:100%;bottom:2px;height:1.5px;background:currentColor;transition:right .35s var(--ease)}
+.links a:hover{opacity:1}.links a:hover::after{right:0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:46px;padding:0 22px;border-radius:999px;border:1.5px solid transparent;font:600 15px/1 var(--sans);text-decoration:none;transition:transform .2s var(--ease),background .25s,color .25s,border-color .25s,box-shadow .25s;white-space:nowrap}
+.btn:active{transform:scale(.97)}
+.btn svg{width:18px;height:18px;flex:none}
+.btn-clay{background:var(--clay);color:#fff8ee}
+.btn-clay:hover{background:var(--clay-d);box-shadow:0 8px 22px -10px rgba(127,44,26,.8)}
+.btn-line{border-color:currentColor;background:transparent}
+.btn-line:hover{background:var(--ink);color:var(--plaster);border-color:var(--ink)}
+.on-dark .btn-line:hover{background:var(--cream);color:var(--wood);border-color:var(--cream)}
+.nav .btn{min-height:42px;padding:0 18px;font-size:14px}
+.burger{display:none;width:46px;height:46px;border-radius:50%;border:1.5px solid currentColor;background:transparent;align-items:center;justify-content:center}
+.burger svg{width:20px;height:20px}
+.progress{position:absolute;left:0;bottom:-2px;height:2px;width:100%;transform-origin:0 50%;transform:scaleX(0);background:linear-gradient(90deg,var(--abaca),var(--clay))}
+.menu{position:fixed;inset:0;z-index:70;background:var(--wood);color:var(--cream);display:none;flex-direction:column;padding:24px clamp(16px,6vw,40px)}
+.menu.open{display:flex}
+.menu .top{display:flex;justify-content:space-between;align-items:center;height:56px}
+.menu ol{list-style:none;padding:0;margin:32px 0 0;counter-reset:m}
+.menu li{counter-increment:m;border-bottom:1px solid var(--line-c)}
+.menu li a{display:flex;align-items:baseline;gap:14px;padding:16px 0;text-decoration:none;font:600 34px/1.1 var(--serif)}
+.menu li a::before{content:"0" counter(m);font:500 12px/1 var(--sans);letter-spacing:.15em;color:var(--abaca)}
+.menu .mcta{margin-top:auto;display:grid;gap:10px}
+@media (max-width:960px){.links,.nav .btn-clay{display:none}.burger{display:inline-flex}}
+
+/* ---------- HERO / LOOM ---------- */
+.loom{position:relative;margin-top:-66px;background:var(--wood);color:var(--cream)}
+.stage{position:relative;height:100vh;height:100svh;min-height:560px;overflow:hidden}
+.pin .loom{height:260vh}
+.pin .stage{position:sticky;top:0}
+.poster{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:72% 50%}
+.doors{position:absolute;inset:0;perspective:1600px;z-index:3}
+.door{position:absolute;top:0;height:100%;width:50%;backface-visibility:hidden;will-change:transform}
+.door canvas{width:100%;height:100%;display:block}
+.door.l{left:0;transform-origin:0 50%}
+.door.r{right:0;transform-origin:100% 50%}
+.door .shade{position:absolute;inset:0;pointer-events:none;opacity:0}
+.door.l .shade{background:linear-gradient(90deg,rgba(20,10,5,.1),rgba(20,10,5,.75))}
+.door.r .shade{background:linear-gradient(270deg,rgba(20,10,5,.1),rgba(20,10,5,.75))}
+.door .edge{position:absolute;top:0;bottom:0;width:10px;background:linear-gradient(90deg,#5a3624,#2a1810);opacity:0}
+.door.l .edge{right:0}.door.r .edge{left:0}
+.no-canvas .doors{display:none}
+.scrim{position:absolute;inset:0;z-index:4;pointer-events:none;background:
+  linear-gradient(90deg,rgba(32,17,10,.92) 0%,rgba(32,17,10,.78) 30%,rgba(32,17,10,.15) 58%,rgba(32,17,10,0) 70%),
+  linear-gradient(0deg,rgba(32,17,10,.7),rgba(32,17,10,0) 30%)}
+.hero-copy{position:absolute;z-index:5;left:max(clamp(16px,4vw,56px),calc((100% - 1200px)/2));bottom:clamp(56px,11vh,120px);max-width:min(640px,52vw)}
+.hero-copy .eyebrow{color:var(--abaca-2);white-space:nowrap;display:flex;align-items:center;gap:12px}
+.hero-copy .eyebrow::before{content:"";width:34px;height:1.5px;background:var(--abaca-2)}
+.hero-copy h1{font-size:clamp(54px,8.2vw,128px);line-height:.92;margin:18px 0 22px;color:var(--cream);letter-spacing:-.02em}
+.hero-copy h1 em{color:var(--abaca-2)}
+.hero-copy p{font-size:clamp(16px,1.35vw,19px);color:var(--cream-70);max-width:46ch}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.hero-cta .btn-line{color:var(--cream)}
+.illus-tag{position:absolute;z-index:6;right:clamp(16px,3vw,40px);bottom:20px;font:500 11.5px/1.3 var(--sans);letter-spacing:.04em;color:var(--cream-70);background:rgba(32,17,10,.6);border:1px solid var(--line-c);padding:7px 11px;border-radius:999px;max-width:min(380px,80vw)}
+.cue{position:absolute;z-index:6;left:50%;bottom:22px;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:8px;font:600 10.5px/1 var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--cream-55)}
+.cue i{width:1.5px;height:38px;background:linear-gradient(var(--abaca),transparent);animation:cue 1.8s var(--ease) infinite}
+@keyframes cue{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+.stage-meter{position:absolute;z-index:6;right:clamp(16px,3vw,40px);top:96px;display:flex;flex-direction:column;gap:10px;font:600 10.5px/1 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--cream-55)}
+.stage-meter span{display:flex;align-items:center;gap:10px;transition:color .3s}
+.stage-meter span::before{content:"";width:18px;height:1.5px;background:currentColor;transition:width .3s}
+.stage-meter span.on{color:var(--abaca-2)}.stage-meter span.on::before{width:32px}
+.no-pin .stage-meter,.no-pin .cue{display:none}
+
+/* inside (behind the doors) */
+.inside{background:var(--plaster);color:var(--ink);position:relative}
+.pin .inside{position:absolute;inset:0;z-index:1;display:flex;align-items:center;padding-top:66px}
+.inside .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(28px,5vw,72px);align-items:center;padding-block:clamp(56px,7vw,96px)}
+.pin .inside .wrap{padding-block:0}
+.inside h2{font-size:clamp(40px,5.6vw,84px);margin:16px 0 20px}
+.inside .frame{position:relative}
+.inside .frame img{width:100%;height:min(58vh,500px);object-fit:cover;border:12px solid var(--wood-2);box-shadow:0 30px 60px -30px rgba(42,24,16,.6),inset 0 0 0 1px #000}
+.cap{font:500 12px/1.4 var(--sans);color:var(--ink-55);margin-top:10px;letter-spacing:.02em}
+.inside .row{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.facts{display:grid;grid-template-columns:repeat(3,auto);justify-content:start;gap:8px 28px;margin-top:26px;padding-top:22px;border-top:1px solid var(--line)}
+.facts b{display:block;font:600 34px/1 var(--serif);color:var(--clay)}
+.facts span{font:500 12.5px/1.3 var(--sans);color:var(--ink-70)}
+
+/* sections */
+section{position:relative}
+.sec{padding-block:clamp(80px,10vw,140px)}
+.head{display:grid;grid-template-columns:1fr 1fr;gap:24px 56px;align-items:end;margin-bottom:clamp(40px,5vw,64px)}
+.head .eyebrow{grid-column:1/-1;margin-bottom:-8px}
+
+/* house */
+.house{background:var(--plaster);border-top:1px solid var(--line)}
+.house-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(28px,5vw,80px);align-items:start}
+.tiles{position:relative}
+.tiles img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:220px 220px var(--r) var(--r)}
+.quote{margin-top:30px;font:italic 500 clamp(24px,2.4vw,32px)/1.25 var(--serif);color:var(--wood-2);border-left:3px solid var(--clay);padding-left:20px}
+.quote small{display:block;font:500 12px/1.4 var(--sans);font-style:normal;color:var(--ink-55);margin-top:10px;letter-spacing:.04em}
+.ledger{list-style:none;margin:0;padding:0;border-top:1.5px solid var(--ink)}
+.ledger li{display:grid;grid-template-columns:64px 1fr auto;gap:18px;align-items:baseline;padding:22px 0;border-bottom:1px solid var(--line)}
+.ledger .n{font:600 14px/1 var(--sans);letter-spacing:.12em;color:var(--clay)}
+.ledger h3{font-size:clamp(24px,2.3vw,32px);line-height:1.1}
+.ledger p{color:var(--ink-70);font-size:15.5px;margin-top:6px}
+.ledger .tag{font:600 10.5px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--abaca-d);border:1px solid var(--abaca);padding:6px 9px;border-radius:999px;white-space:nowrap}
+.weave-strip{margin-top:40px;display:grid;grid-template-columns:200px 1fr;gap:22px;align-items:center;background:var(--plaster-2);border-radius:var(--r);padding:14px}
+.weave-strip img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:4px}
+.weave-strip p{font-size:15px;color:var(--ink-70)}
+.weave-strip b{font-family:var(--serif);font-size:22px;color:var(--ink);display:block;line-height:1.15;margin-bottom:6px}
+
+/* gallery wall */
+.gallery{background:var(--wood);color:var(--cream);overflow:hidden}
+.gallery::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 60% 40% at 50% 0%,rgba(226,199,147,.14),transparent 70%);pointer-events:none}
+.gallery h2{color:var(--cream)}.gallery h2 em{color:var(--abaca-2)}
+.gallery .eyebrow{color:var(--abaca)}
+.gallery .lede{color:var(--cream-70)}
+.wall{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:clamp(52px,6vw,84px);gap:clamp(14px,2vw,28px);position:relative}
+.piece{position:relative;border:0;background:none;padding:0;text-align:left;display:flex;flex-direction:column}
+.piece .fr,.piece .mat{display:block}
+.piece .fr{flex:1;min-height:0;padding:clamp(10px,1.2vw,16px);background:linear-gradient(135deg,#4a2c1d,#2f1b11 60%,#4a2c1d);box-shadow:0 26px 40px -22px rgba(0,0,0,.85),inset 0 0 0 1px rgba(255,235,200,.08);transition:transform .45s var(--ease),box-shadow .45s}
+.piece .mat{width:100%;height:100%;background:#efe4d0;padding:clamp(8px,1vw,14px);box-shadow:inset 0 2px 6px rgba(0,0,0,.25)}
+.piece .mat svg{width:100%;height:100%}
+.piece .plate{margin-top:10px;font:600 10.5px/1.35 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--abaca-2);display:flex;justify-content:space-between;gap:8px}
+.piece .plate span:last-child{color:var(--cream-55);font-weight:500;letter-spacing:.06em;text-transform:none}
+.piece .note{display:none}
+.no-js .piece .note{display:block;font-size:14px;color:var(--cream-70);margin-top:6px}
+.piece:hover .fr,.piece:focus-visible .fr{transform:translateY(-6px) rotate(-.6deg);box-shadow:0 40px 50px -24px rgba(0,0,0,.9),inset 0 0 0 1px rgba(255,235,200,.15)}
+.piece::after{content:"View note";position:absolute;top:14px;right:14px;font:600 11px/1 var(--sans);letter-spacing:.06em;background:var(--clay);color:#fff8ee;padding:8px 10px;border-radius:999px;opacity:0;transform:translateY(4px);transition:.3s var(--ease)}
+.piece:hover::after,.piece:focus-visible::after{opacity:1;transform:none}
+.no-js .piece::after{display:none}
+.p1{grid-column:1/5;grid-row:span 5}.p2{grid-column:5/9;grid-row:span 3}.p3{grid-column:9/13;grid-row:span 4}
+.p4{grid-column:5/9;grid-row:span 4}.p5{grid-column:1/5;grid-row:span 3}.p6{grid-column:9/13;grid-row:span 4}
+.p7{grid-column:1/7;grid-row:span 3}.p8{grid-column:7/13;grid-row:span 3}
+.wall-foot{margin-top:36px;font:500 13px/1.5 var(--sans);color:var(--cream-55);max-width:70ch}
+
+/* lightbox */
+.lb{position:fixed;inset:0;z-index:90;background:rgba(22,12,7,.94);display:none;align-items:center;justify-content:center;padding:clamp(16px,4vw,48px);color:var(--cream)}
+.lb.open{display:flex}
+.lb-in{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(20px,4vw,56px);align-items:center;width:min(1100px,100%);max-height:100%}
+.lb-art{background:linear-gradient(135deg,#4a2c1d,#2f1b11);padding:16px;max-height:78vh}
+.lb-art .mat{background:#efe4d0;padding:14px;height:100%}
+.lb-art svg{width:100%;height:auto;max-height:calc(78vh - 60px);margin:auto}
+.lb-txt .eyebrow{color:var(--abaca)}
+.lb-txt h3{font-size:clamp(34px,4vw,54px);line-height:1;margin:12px 0 16px}
+.lb-txt p{color:var(--cream-70);font-size:16.5px}
+.lb-txt .src{margin-top:14px;font-size:13px;color:var(--cream-55)}
+.lb-ctrl{display:flex;gap:10px;margin-top:26px;align-items:center}
+.ic{width:48px;height:48px;border-radius:50%;border:1.5px solid var(--line-c);background:rgba(255,255,255,.04);display:inline-flex;align-items:center;justify-content:center;color:var(--cream);transition:background .2s,border-color .2s}
+.ic:hover{background:var(--cream);color:var(--wood);border-color:var(--cream)}
+.ic svg{width:20px;height:20px}
+.lb-count{font:600 12px/1 var(--sans);letter-spacing:.14em;color:var(--cream-55);margin-left:8px}
+.lb-close{position:absolute;top:18px;right:18px}
+
+/* explorer */
+.explore{background:var(--plaster-2)}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:28px}
+.tab{min-height:46px;padding:0 20px;border-radius:999px;border:1.5px solid var(--line);background:var(--plaster);font:600 14.5px/1 var(--sans);transition:.25s}
+.tab:hover{border-color:var(--ink)}
+.tab[aria-selected="true"]{background:var(--wood);color:var(--cream);border-color:var(--wood)}
+.panel{display:grid;grid-template-columns:1.15fr .85fr;background:var(--plaster);border-radius:var(--r);overflow:hidden;box-shadow:0 30px 60px -40px rgba(42,24,16,.5)}
+.js .panel[hidden]{display:none}
+.no-js .panel{margin-bottom:20px}
+.panel .media{position:relative;min-height:420px;background:var(--wood-2)}
+.panel .media img,.panel .media svg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.panel .media .cap{position:absolute;left:14px;bottom:12px;margin:0;background:rgba(32,17,10,.72);color:var(--cream);padding:6px 10px;border-radius:999px}
+.panel .body{padding:clamp(28px,4vw,52px);display:flex;flex-direction:column;gap:16px}
+.panel h3{font-size:clamp(32px,3.4vw,48px);line-height:1}
+.panel .q{font:italic 500 22px/1.3 var(--serif);color:var(--clay-d)}
+.panel ul{margin:0;padding:0;list-style:none;display:grid;gap:10px}
+.panel li{display:flex;gap:12px;font-size:15.5px;color:var(--ink-70)}
+.panel li::before{content:"";flex:none;width:8px;height:8px;margin-top:9px;background:var(--clay);transform:rotate(45deg)}
+.panel .body .btn{align-self:flex-start;margin-top:auto}
+.rate-note{font:500 13px/1.45 var(--sans);color:var(--ink-55);border-top:1px dashed var(--line);padding-top:14px}
+
+/* walk strip */
+.walk{background:var(--plaster)}
+.street{position:relative;background:var(--wood);border-radius:var(--r);padding:clamp(24px,3vw,40px);color:var(--cream);overflow:hidden}
+.street svg.road{width:100%;height:auto}
+.stops{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:-6px}
+.stop{border:1.5px solid var(--line-c);background:rgba(255,255,255,.03);border-radius:var(--r);padding:16px;text-align:left;min-height:84px;transition:.25s;display:flex;flex-direction:column;gap:6px}
+.stop small{font:600 10.5px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--abaca)}
+.stop b{font:600 24px/1.05 var(--serif)}
+.stop:hover{border-color:var(--abaca)}
+.stop[aria-pressed="true"]{background:var(--clay);border-color:var(--clay)}
+.stop[aria-pressed="true"] small{color:#ffe3c9}
+.stop.home{cursor:default;border-style:dashed}
+.walk-note{margin-top:20px;display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:center;background:rgba(246,236,219,.06);border-radius:var(--r);padding:18px 20px;min-height:92px}
+.walk-note .big{font:600 44px/1 var(--serif);color:var(--abaca-2)}
+.walk-note p{color:var(--cream-70);font-size:15.5px}
+.walk-note q{font-family:var(--serif);font-style:italic;font-size:21px;color:var(--cream)}
+.road .pin-dot{transition:r .3s,fill .3s}
+.road .lbl{font:600 13px var(--sans);fill:var(--cream);letter-spacing:.04em}
+.arrive{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px}
+.arrive>div{background:var(--plaster-2);border-radius:var(--r);padding:22px;display:flex;gap:16px;align-items:center}
+.arrive svg{width:40px;height:40px;flex:none;color:var(--clay)}
+.arrive b{font:600 24px/1.1 var(--serif);display:block}
+.arrive p{font-size:14.5px;color:var(--ink-70)}
+
+/* booking helper */
+.book{background:var(--clay-d);color:var(--cream);overflow:hidden}
+.book::before{content:"";position:absolute;inset:0;opacity:.13;background-image:repeating-linear-gradient(90deg,#e2c793 0 6px,transparent 6px 14px),repeating-linear-gradient(0deg,#e2c793 0 6px,transparent 6px 14px);pointer-events:none}
+.book h2{color:var(--cream)}.book h2 em{color:var(--abaca-2)}
+.book .eyebrow{color:var(--abaca-2)}.book .lede{color:var(--cream-70)}
+.helper{position:relative;background:var(--plaster);color:var(--ink);border-radius:var(--r);display:grid;grid-template-columns:260px 1fr;min-height:470px;box-shadow:0 40px 70px -40px rgba(0,0,0,.7)}
+.steps{background:var(--wood);color:var(--cream);padding:30px 26px;border-radius:var(--r) 0 0 var(--r);list-style:none;margin:0;display:flex;flex-direction:column;gap:6px}
+.steps li{display:flex;gap:14px;align-items:center;padding:12px 0;color:var(--cream-55);font:600 14px/1.2 var(--sans)}
+.steps li i{width:30px;height:30px;border-radius:50%;border:1.5px solid currentColor;display:inline-flex;align-items:center;justify-content:center;font-style:normal;font-size:12.5px;flex:none}
+.steps li.cur{color:var(--cream)}.steps li.cur i{background:var(--clay);border-color:var(--clay)}
+.steps li.done{color:var(--abaca-2)}
+.steps li em{display:block;font:500 12.5px/1.3 var(--sans);font-style:normal;color:var(--cream-55);margin-top:3px}
+.steps .so-far{margin-top:auto;font:500 12px/1.45 var(--sans);color:var(--cream-55);border-top:1px solid var(--line-c);padding-top:14px}
+.pane{padding:clamp(26px,3.5vw,46px);display:flex;flex-direction:column}
+.pane h3{font-size:clamp(30px,3vw,42px);line-height:1.05;margin-bottom:6px}
+.pane .hint{color:var(--ink-55);font-size:15px;margin-bottom:24px}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{min-height:50px;min-width:62px;padding:0 20px;border-radius:999px;border:1.5px solid var(--line);background:#fffaf1;font:600 15.5px/1 var(--sans);transition:.2s}
+.chip:hover{border-color:var(--ink);transform:translateY(-1px)}
+.chip[aria-pressed="true"]{background:var(--wood);color:var(--cream);border-color:var(--wood)}
+.chips.big .chip{min-height:58px;font-size:16px}
+.sub{font:600 12px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--ink-55);margin:26px 0 12px}
+.pane-foot{margin-top:auto;padding-top:26px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.back{background:none;border:0;font:600 14.5px/1 var(--sans);color:var(--ink-70);padding:12px 4px;text-decoration:underline;text-underline-offset:4px}
+.back[disabled]{visibility:hidden}
+.msg{background:#fffaf1;border:1px solid var(--line);border-left:4px solid var(--clay);border-radius:4px;padding:18px 20px;font:500 14.5px/1.6 ui-monospace,"SF Mono",Menlo,monospace;white-space:pre-wrap;color:var(--ink);margin:0;max-height:260px;overflow:auto}
+.msg-to{font-size:14px;color:var(--ink-70);margin-bottom:10px}
+.out{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.privacy{margin-top:14px;font-size:13px;color:var(--ink-55)}
+.copied{background:var(--wood)!important;color:var(--cream)!important;border-color:var(--wood)!important}
+.no-js .helper{display:none}
+.nojs-book{display:none}
+.no-js .nojs-book{display:block;background:var(--plaster);color:var(--ink);border-radius:var(--r);padding:28px}
+
+/* find us */
+.find{background:var(--plaster)}
+.find-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(24px,4vw,56px);align-items:stretch}
+.card{background:var(--plaster-2);border-radius:var(--r);padding:clamp(22px,3vw,36px)}
+.addr{font:600 clamp(28px,2.8vw,38px)/1.1 var(--serif);margin:10px 0 24px}
+.lines{display:grid;gap:10px}
+.line{display:grid;grid-template-columns:1fr auto auto;gap:8px;align-items:center;background:var(--plaster);border-radius:var(--r);padding:10px 10px 10px 16px}
+.line small{display:block;font:600 10.5px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--ink-55);margin-bottom:5px}
+.line a.v{font:600 17px/1.2 var(--sans);text-decoration:none;word-break:break-word}
+.line a.v:hover{color:var(--clay)}
+.mini{min-height:42px;padding:0 14px;border-radius:999px;border:1.5px solid var(--line);background:#fffaf1;font:600 13px/1 var(--sans);display:inline-flex;align-items:center;gap:6px;text-decoration:none;transition:.2s}
+.mini:hover{border-color:var(--ink)}
+.mini.call{background:var(--clay);color:#fff8ee;border-color:var(--clay)}
+.mini.call:hover{background:var(--clay-d)}
+.mini svg{width:15px;height:15px}
+.map{position:relative;border-radius:var(--r);overflow:hidden;min-height:440px;background:var(--wood);color:var(--cream);display:flex}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.map-face{position:relative;flex:1;display:flex;flex-direction:column;justify-content:flex-end;padding:28px;gap:14px}
+.map-face svg.plan{position:absolute;inset:0;width:100%;height:100%}
+.map-face>*:not(svg){position:relative}
+.map-face .btns{display:flex;gap:10px;flex-wrap:wrap}
+.map-face .btn-line{color:var(--cream)}
+.faq{margin-top:clamp(56px,7vw,96px);display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(24px,4vw,56px)}
+details{border-bottom:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:16px;align-items:center;padding:20px 0;font:600 clamp(21px,1.9vw,25px)/1.2 var(--serif)}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";width:14px;height:14px;flex:none;border-right:2px solid var(--clay);border-bottom:2px solid var(--clay);transform:rotate(45deg) translateY(-4px);transition:transform .3s}
+details[open] summary::after{transform:rotate(-135deg) translateY(-2px)}
+details p{padding:0 0 20px;color:var(--ink-70);max-width:62ch}
+
+/* footer */
+footer{background:var(--wood);color:var(--cream-70);padding:clamp(64px,8vw,100px) 0 40px;font-size:14.5px}
+.foot{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:32px}
+footer .brand{color:var(--cream);font-size:30px;margin-bottom:14px}
+footer h4{font:600 11px/1 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--abaca);margin:0 0 14px}
+footer a{text-decoration:none;display:block;padding:4px 0}
+footer a:hover{color:var(--cream)}
+.legal{margin-top:48px;padding-top:22px;border-top:1px solid var(--line-c);display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:12.5px;color:var(--cream-55)}
+
+/* call bar */
+.cbar{position:fixed;left:10px;right:10px;bottom:10px;z-index:40;display:none;grid-template-columns:1fr 1fr 1.3fr;gap:6px;background:rgba(42,24,16,.95);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);padding:6px;border-radius:999px;box-shadow:0 16px 30px -12px rgba(0,0,0,.6);transform:translateY(130%);transition:transform .4s var(--ease)}
+.cbar.show{transform:none}
+.cbar a{min-height:48px;border-radius:999px;display:flex;align-items:center;justify-content:center;gap:7px;text-decoration:none;color:var(--cream);font:600 14px/1 var(--sans)}
+.cbar a:last-child{background:var(--clay)}
+.cbar svg{width:17px;height:17px}
+.no-js .cbar{transform:none}
+
+/* reveal */
+.js.motion .rv{opacity:0;transform:translateY(26px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.js.motion .rv.in{opacity:1;transform:none}
+
+@media (max-width:960px){
+  .head,.house-grid,.inside .wrap,.find-grid,.faq,.panel,.foot{grid-template-columns:1fr}
+  .helper{grid-template-columns:1fr}
+  .steps{flex-direction:row;border-radius:var(--r) var(--r) 0 0;padding:14px 16px;gap:4px;overflow-x:auto}
+  .steps li{padding:4px 0;font-size:12.5px;gap:8px;flex:1;flex-direction:column;text-align:center}
+  .steps li em,.steps .so-far{display:none}
+  .stops{grid-template-columns:1fr 1fr}
+  .arrive{grid-template-columns:1fr}
+  .wall{grid-template-columns:repeat(2,1fr);grid-auto-rows:auto}
+  .piece{grid-column:auto!important;grid-row:auto!important}
+  .piece .fr{aspect-ratio:4/5}
+  .p1,.p6,.p7,.p8{grid-column:1/-1!important}.p6 .fr{aspect-ratio:16/10!important}
+  .piece .plate{flex-direction:column;gap:3px}.p1 .fr{aspect-ratio:1/1}.p7 .fr,.p8 .fr{aspect-ratio:16/9}
+  .pin .inside .wrap{gap:18px}
+  .pin .inside .frame{display:none}
+  .panel .media{min-height:260px}
+  .cbar{display:grid}
+  footer{padding-bottom:110px}
+}
+@media (max-width:640px){
+  body{font-size:16px}
+  .hero-copy{left:16px;right:16px;max-width:none;bottom:clamp(64px,12vh,110px)}
+  .scrim{background:linear-gradient(0deg,rgba(32,17,10,.95) 0%,rgba(32,17,10,.82) 38%,rgba(32,17,10,.1) 64%,rgba(32,17,10,0) 75%)}
+  .hero-copy h1{font-size:clamp(48px,14vw,64px);margin:14px 0 14px}
+  .hero-cta .btn{flex:1}
+  .illus-tag{left:16px;right:auto;bottom:14px;font-size:10.5px}
+  .cue{display:none}
+  .stage-meter{display:none}
+  .hero-copy .eyebrow{white-space:normal}
+  .facts{grid-template-columns:repeat(3,1fr);gap:8px 14px}
+  .facts b{font-size:28px}
+  .ledger li{grid-template-columns:40px 1fr}
+  .ledger .tag{grid-column:2;justify-self:start}
+  .weave-strip{grid-template-columns:96px 1fr}
+  .line{grid-template-columns:1fr auto;}
+  .line a.v{font-size:15.5px}
+  .line a.v.em{font-size:15.5px}
+  .line.em-line{grid-template-columns:auto 1fr}
+  .line.em-line>div{grid-column:1/-1}
+  .line.em-line .mini.call{grid-column:auto}
+  .line.em-line .mini.cp{grid-column:auto;grid-row:auto}
+  .line .mini.cp{grid-column:2;grid-row:1}
+  .line .mini.call{grid-column:1/-1}
+  .lb-in{grid-template-columns:1fr;gap:16px;overflow:auto;max-height:100%}
+  .lb-art{max-height:48vh;padding:10px}.lb-art svg{max-height:calc(48vh - 40px)}
+  .lb-txt h3{font-size:32px}
+  .lb{align-items:flex-start;padding-top:70px;background:rgba(22,12,7,.985)}
+  .walk-note{grid-template-columns:1fr;gap:6px}
+  .street svg.road{width:150%;max-width:none;margin-left:-25%}
+  .street{padding:18px}
+  .map{min-height:380px}
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+</style>
+</head>
+<body class="no-js">
+<script>document.body.classList.replace('no-js','js');</script>
+
+<div class="ribbon">Concept redesign by Jeig Torio · not the business's official website</div>
+
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Darunday Manor, back to top">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="6.5" fill="#b0442a"/><g stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M16 2.5v5M16 24.5v5M2.5 16h5M24.5 16h5M6.5 6.5l3.4 3.4M22.1 22.1l3.4 3.4M6.5 25.5l3.4-3.4M22.1 9.9l3.4-3.4"/></g></svg>
+      Darunday Manor
+    </a>
+    <ul class="links">
+      <li><a href="#house">The house</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#stay">Rooms &amp; more</a></li>
+      <li><a href="#walk">Walk</a></li>
+      <li><a href="#find">Find us</a></li>
+    </ul>
+    <a class="btn btn-clay" href="#book">Request a stay</a>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 8h16M4 16h16"/></svg></button>
+  </div>
+  <div class="progress" id="progress"></div>
+</header>
+
+<div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="Menu">
+  <div class="top"><span class="brand" style="color:var(--cream)">Darunday Manor</span><button class="ic" id="menuClose" aria-label="Close menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+  <ol>
+    <li><a href="#house">The house</a></li>
+    <li><a href="#gallery">Gallery wall</a></li>
+    <li><a href="#stay">Rooms &amp; more</a></li>
+    <li><a href="#walk">Walk</a></li>
+    <li><a href="#book">Request a stay</a></li>
+    <li><a href="#find">Find us</a></li>
+  </ol>
+  <div class="mcta">
+    <a class="btn btn-clay" href="tel:+63384122512">Call +63 (38) 412-2512</a>
+    <a class="btn btn-line" style="color:var(--cream)" href="mailto:reservations@darundaymanor.com">reservations@darundaymanor.com</a>
+  </div>
+</div>
+
+<main id="top">
+<!-- ============ HERO: THE LOOM ============ -->
+<section class="loom on-dark" id="loom" aria-label="Darunday Manor, Tagbilaran City, Bohol">
+  <div class="stage" id="stage">
+    <div class="inside" id="inside">
+      <div class="wrap">
+        <div>
+          <p class="eyebrow">Behind the weave</p>
+          <h2>Sixteen rooms and the work of <em>local artists.</em></h2>
+          <p class="lede">Headboards and cabinet doors with “abaca fiber woven by the local Eskaya tribe”, clay roof tiles imported from Portugal, an Aztec motif, and art by local artists.</p>
+          <div class="facts">
+            <div><b>16</b><span>air-conditioned rooms</span></div>
+            <div><b>2006</b><span>opened in October</span></div>
+            <div><b>10–15</b><span>minutes by car from the airport or pier</span></div>
+          </div>
+          <div class="row"><a class="btn btn-clay" href="#gallery">Walk the gallery wall</a><a class="btn btn-line" href="#book">Request a stay</a></div>
+        </div>
+        <figure class="frame" style="margin:0">
+          <img src="assets/room-headboard.webp" width="1400" height="899" alt="A bed with a carved wooden headboard between two lamps, light falling across the cover" loading="lazy">
+          <figcaption class="cap">Concept photo.</figcaption>
+        </figure>
+      </div>
+    </div>
+
+    <img class="poster" id="poster" src="assets/weave-poster.webp" width="1600" height="1000" alt="Illustration: abaca-coloured threads woven into a terracotta sun on a dark ground">
+    <div class="doors" id="doors" aria-hidden="true">
+      <div class="door l"><canvas id="cl"></canvas><div class="shade"></div><div class="edge"></div></div>
+      <div class="door r"><canvas id="cr"></canvas><div class="shade"></div><div class="edge"></div></div>
+    </div>
+    <div class="scrim" id="scrim"></div>
+
+    <div class="hero-copy" id="heroCopy">
+      <p class="eyebrow">Pension house · Tagbilaran City, Bohol</p>
+      <h1>Make yourself <em>at home.</em></h1>
+      <p>Darunday Manor, “the place with an old world charm”, at the heart of Tagbilaran City. Sixteen air-conditioned rooms with solar-heated showers and baths.</p>
+      <div class="hero-cta">
+        <a class="btn btn-clay" href="#book">Request a stay</a>
+        <a class="btn btn-line" href="tel:+63384122512"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2"/></svg>Call us</a>
+      </div>
+    </div>
+    <div class="stage-meter" id="meter" aria-hidden="true"><span data-s="0">Warp</span><span data-s="1">Weft</span><span data-s="2">Sun</span><span data-s="3">Open</span></div>
+    <div class="cue" id="cue" aria-hidden="true">Scroll to weave<i></i></div>
+    <p class="illus-tag" id="illusTag">Illustration drawn in code: a woven sun after the house's Aztec motif. Not a photo of the manor's weaving.</p>
+  </div>
+</section>
+
+<!-- ============ THE HOUSE ============ -->
+<section class="house sec" id="house">
+  <div class="wrap house-grid">
+    <div class="rv">
+      <figure class="tiles" style="margin:0">
+        <img src="assets/roof-tiles.webp" width="1400" height="934" alt="Rows of curved terracotta clay roof tiles in low sun" loading="lazy" style="object-position:40% 50%">
+        <figcaption class="cap">Concept photo.</figcaption>
+      </figure>
+      <blockquote class="quote" style="margin:30px 0 0">“Make yourself at home at Darunday Manor Pensione House, the place with an old world charm.”<small>From the manor's own homepage</small></blockquote>
+    </div>
+    <div>
+      <p class="eyebrow rv">The house</p>
+      <h2 class="rv" style="margin:16px 0 22px">Clay, abaca and <em>an old world charm.</em></h2>
+      <p class="lede rv" style="margin-bottom:34px">A small hotel “located at the heart of Tagbilaran City, Bohol”, opened in October 2006. What the house is made of, in its own words:</p>
+      <ol class="ledger rv">
+        <li><span class="n">01</span><div><h3>Sixteen rooms</h3><p>“sixteen (16) air-conditioned rooms, each room with solar-heated showers and baths”.</p></div><span class="tag">Rooms</span></li>
+        <li><span class="n">02</span><div><h3>Woven abaca</h3><p>Headboards and cabinet doors with “abaca fiber woven by the local Eskaya tribe”.</p></div><span class="tag">Craft</span></li>
+        <li><span class="n">03</span><div><h3>Clay roof tiles</h3><p>Clay roof tiles imported from Portugal.</p></div><span class="tag">Roof</span></li>
+        <li><span class="n">04</span><div><h3>An Aztec motif</h3><p>An Aztec motif, listed among the house's details. It is the idea behind the woven sun at the top of this page.</p></div><span class="tag">Detail</span></li>
+        <li><span class="n">05</span><div><h3>Local art</h3><p>Art by local artists, including a lobby painting titled “Aztec Sun”.</p></div><span class="tag">Gallery</span></li>
+      </ol>
+      <div class="weave-strip rv">
+        <img src="assets/woven-fibre.webp" width="1200" height="674" alt="Close-up of a tight natural-fibre weave" loading="lazy">
+        <p><b>Ask to see the weaving.</b>Concept photo: a stock natural-fibre weave standing in for the manor's own abaca until real photos are added.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ GALLERY WALL ============ -->
+<section class="gallery sec on-dark" id="gallery">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow rv">Stay inside a gallery</p>
+      <h2 class="rv">Eight frames, <em>eight notes</em> about the house.</h2>
+      <p class="lede rv">The manor is decorated with art by local artists. These panels are our own abstract illustrations, not their paintings. Open any frame to read what the house says about itself.</p>
+    </div>
+    <div class="wall" id="wall">
+      <button class="piece p1 rv" data-i="0" aria-label="Open note: Woven sun">
+        <span class="fr"><span class="mat"><svg viewBox="0 0 300 380" aria-hidden="true"><rect width="300" height="380" fill="#2a1810"/><g fill="#c9a46f" opacity=".35"><rect x="0" y="0" width="300" height="380" fill="url(#gw)"/></g><g transform="translate(150 175)"><g fill="#c9613f"><path id="ray" d="M-9 -64 L0 -118 L9 -64Z"/><use href="#ray" transform="rotate(22.5)"/><use href="#ray" transform="rotate(45)"/><use href="#ray" transform="rotate(67.5)"/><use href="#ray" transform="rotate(90)"/><use href="#ray" transform="rotate(112.5)"/><use href="#ray" transform="rotate(135)"/><use href="#ray" transform="rotate(157.5)"/><use href="#ray" transform="rotate(180)"/><use href="#ray" transform="rotate(202.5)"/><use href="#ray" transform="rotate(225)"/><use href="#ray" transform="rotate(247.5)"/><use href="#ray" transform="rotate(270)"/><use href="#ray" transform="rotate(292.5)"/><use href="#ray" transform="rotate(315)"/><use href="#ray" transform="rotate(337.5)"/></g><circle r="58" fill="#e2c793"/><circle r="46" fill="#b0442a"/><circle r="30" fill="none" stroke="#e2c793" stroke-width="4" stroke-dasharray="6 6"/><circle r="12" fill="#2a1810"/></g><path d="M30 330h240" stroke="#e2c793" stroke-width="2" stroke-dasharray="10 6"/></svg></span></span>
+        <span class="plate"><span>No. 01 · Woven sun</span><span>Concept illustration</span></span>
+        <span class="note">The house names an Aztec motif among its details, and a lobby painting titled “Aztec Sun”.</span>
+      </button>
+      <button class="piece p2 rv" data-i="1" aria-label="Open note: Abaca grid">
+        <span class="fr"><span class="mat"><svg viewBox="0 0 300 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="300" height="200" fill="#e2c793"/><g fill="#9c7a4a"><rect x="0" y="0" width="300" height="200" fill="url(#gx)"/></g></svg></span></span>
+        <span class="plate"><span>No. 02 · Abaca grid</span><span>Concept illustration</span></span>
+        <span class="note">Headboards and cabinet doors with “abaca fiber woven by the local Eskaya tribe”.</span>
+      </button>
+      <button class="piece p3 rv" data-i="2" aria-label="Open note: Clay tile rhythm">
+        <span class="fr"><span class="mat"><svg viewBox="0 0 300 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="300" height="300" fill="#7f2c1a"/><rect width="300" height="300" fill="url(#gt)"/></svg></span></span>
+        <span class="plate"><span>No. 03 · Tile rhythm</span><span>Concept illustration</span></span>
+        <span class="note">Clay roof tiles imported from Portugal.</span>
+      </button>
+      <button class="piece p4 rv" data-i="3" aria-label="Open note: Sixteen">
+        <span class="fr"><span class="mat"><svg viewBox="0 0 300 300" aria-hidden="true"><rect width="300" height="300" fill="#f3e9d8"/><g id="win"><path d="M34 98v-30a20 20 0 0140 0v30z" fill="#3b2317"/></g><use href="#win" x="60"/><use href="#win" x="120"/><use href="#win" x="180"/><use href="#win" y="62"/><use href="#win" x="60" y="62"/><use href="#win" x="120" y="62"/><use href="#win" x="180" y="62"/><use href="#win" y="124"/><use href="#win" x="60" y="124"/><use href="#win" x="120" y="124"/><use href="#win" x="180" y="124"/><use href="#win" y="186"/><use href="#win" x="60" y="186"/><use href="#win" x="120" y="186"/><path d="M214 284v-30a20 20 0 0140 0v30z" fill="#b0442a"/></svg></span></span>
+        <span class="plate"><span>No. 04 · Sixteen</span><span>Concept illustration</span></span>
+        <span class="note">Sixteen air-conditioned rooms, each with solar-heated showers and baths.</span>
+      </button>
+      <button class="piece p5 rv" data-i="4" aria-label="Open note: Cup and circle">
+        <span class="fr"><span class="mat"><svg viewBox="0 0 300 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="300" height="200" fill="#c9a46f"/><circle cx="150" cy="100" r="74" fill="#3b2317"/><circle cx="150" cy="100" r="54" fill="#e2c793"/><circle cx="150" cy="100" r="42" fill="#4d3021"/><path d="M196 86h22a14 14 0 010 28h-22" fill="none" stroke="#e2c793" stroke-width="8"/></svg></span></span>
+        <span class="plate"><span>No. 05 · Cup &amp; circle</span><span>Concept illustration</span></span>
+        <span class="note">The Coffee Shop, “Serving up delicious organic Boholano food”.</span>
+      </button>
+      <button class="piece p6 rv" data-i="5" aria-label="Open note: The open door">
+        <span class="fr"><span class="mat"><svg viewBox="0 0 300 300" aria-hidden="true"><rect width="300" height="300" fill="#eadcc4"/><path d="M70 270V110a80 80 0 01160 0v160z" fill="#2a1810"/><path d="M80 270V112a70 70 0 0170-70v228z" fill="#c9a46f"/><path d="M150 42a70 70 0 0170 70v158l-38 14V60z" fill="#9c7a4a"/><circle cx="168" cy="170" r="5" fill="#2a1810"/><text x="150" y="232" text-anchor="middle" font-family="Georgia,serif" font-size="30" fill="#e2c793" opacity="0">.</text><path d="M96 250h40" stroke="#b0442a" stroke-width="6"/></svg></span></span>
+        <span class="plate"><span>No. 06 · The open door</span><span>Concept illustration</span></span>
+        <span class="note">Opened in October 2006.</span>
+      </button>
+      <button class="piece p7 rv" data-i="6" aria-label="Open note: Slow ripples">
+        <span class="fr"><span class="mat"><svg viewBox="0 0 400 220" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="400" height="220" fill="#3b2317"/><g fill="none" stroke="#c9a46f" stroke-width="3"><circle cx="120" cy="110" r="20"/><circle cx="120" cy="110" r="44" opacity=".8"/><circle cx="120" cy="110" r="70" opacity=".6"/><circle cx="120" cy="110" r="98" opacity=".4"/><circle cx="120" cy="110" r="128" opacity=".25"/></g><g fill="none" stroke="#c9613f" stroke-width="3"><circle cx="290" cy="110" r="16"/><circle cx="290" cy="110" r="38" opacity=".7"/><circle cx="290" cy="110" r="62" opacity=".45"/></g></svg></span></span>
+        <span class="plate"><span>No. 07 · Slow ripples</span><span>Concept illustration</span></span>
+        <span class="note">On-call massage and reflexology.</span>
+      </button>
+      <button class="piece p8 rv" data-i="7" aria-label="Open note: The long table">
+        <span class="fr"><span class="mat"><svg viewBox="0 0 400 220" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="400" height="220" fill="#eadcc4"/><rect x="60" y="92" width="280" height="36" rx="18" fill="#3b2317"/><g fill="#b0442a"><circle cx="100" cy="66" r="12"/><circle cx="160" cy="66" r="12"/><circle cx="220" cy="66" r="12"/><circle cx="280" cy="66" r="12"/><circle cx="100" cy="154" r="12"/><circle cx="160" cy="154" r="12"/><circle cx="220" cy="154" r="12"/><circle cx="280" cy="154" r="12"/></g><circle cx="36" cy="110" r="12" fill="#c9a46f"/><circle cx="364" cy="110" r="12" fill="#c9a46f"/></svg></span></span>
+        <span class="plate"><span>No. 08 · The long table</span><span>Concept illustration</span></span>
+        <span class="note">A function room, for gatherings: ask us about it.</span>
+      </button>
+    </div>
+    <p class="wall-foot rv">All eight panels are abstract concept illustrations made for this sample. They are not copies of any artwork in the manor; the real collection is best seen in person.</p>
+  </div>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <pattern id="gw" width="16" height="16" patternUnits="userSpaceOnUse"><rect width="7" height="16"/><rect y="9" width="16" height="5" opacity=".6"/></pattern>
+      <pattern id="gx" width="40" height="40" patternUnits="userSpaceOnUse"><rect x="2" y="2" width="16" height="16" rx="2"/><rect x="22" y="22" width="16" height="16" rx="2"/><rect x="22" y="4" width="16" height="12" rx="2" fill="#c9a46f"/><rect x="4" y="22" width="12" height="16" rx="2" fill="#c9a46f"/></pattern>
+      <pattern id="gt" width="50" height="34" patternUnits="userSpaceOnUse"><path d="M0 34V18a25 18 0 0150 0v16z" fill="#c9613f"/><path d="M6 34V20a19 13 0 0138 0v14z" fill="#b0442a"/><path d="M12 18a13 8 0 0126 0" fill="none" stroke="#e2c793" stroke-width="2" opacity=".6"/></pattern>
+    </defs>
+  </svg>
+</section>
+
+<!-- lightbox -->
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-labelledby="lbTitle">
+  <button class="ic lb-close" id="lbClose" aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <div class="lb-in">
+    <div class="lb-art"><div class="mat" id="lbArt"></div></div>
+    <div class="lb-txt">
+      <p class="eyebrow" id="lbNo">No. 01</p>
+      <h3 id="lbTitle">Woven sun</h3>
+      <p id="lbNote"></p>
+      <p class="src" id="lbSrc"></p>
+      <p class="src">Concept illustration.</p>
+      <div class="lb-ctrl">
+        <button class="ic" id="lbPrev" aria-label="Previous frame"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 5l-7 7 7 7"/></svg></button>
+        <button class="ic" id="lbNext" aria-label="Next frame"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 5l7 7-7 7"/></svg></button>
+        <span class="lb-count" id="lbCount">1 / 8</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ============ EXPLORER ============ -->
+<section class="explore sec" id="stay">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow rv">Rooms &amp; more</p>
+      <h2 class="rv">Sleep, eat, <em>unwind,</em> gather.</h2>
+      <p class="lede rv">Everything under the clay tiles, as the manor describes it. Rates are not listed here: ask us and we'll reply with today's rates.</p>
+    </div>
+    <div class="tabs" role="tablist" aria-label="Rooms and services">
+      <button class="tab" role="tab" id="t0" aria-controls="x0" aria-selected="true">Rooms</button>
+      <button class="tab" role="tab" id="t1" aria-controls="x1" aria-selected="false" tabindex="-1">Coffee Shop</button>
+      <button class="tab" role="tab" id="t2" aria-controls="x2" aria-selected="false" tabindex="-1">Massage &amp; reflexology</button>
+      <button class="tab" role="tab" id="t3" aria-controls="x3" aria-selected="false" tabindex="-1">Function room</button>
+    </div>
+    <div class="panel" role="tabpanel" id="x0" aria-labelledby="t0">
+      <div class="media"><img src="assets/room-headboard.webp" width="1400" height="899" alt="A bed with a carved wooden headboard between two lamps" loading="lazy" style="object-position:60% 40%"><p class="cap">Concept photo.</p></div>
+      <div class="body">
+        <p class="eyebrow">16 rooms</p>
+        <h3>Air-conditioned rooms</h3>
+        <p class="q">“each room with solar-heated showers and baths”</p>
+        <ul><li>Sixteen (16) air-conditioned rooms</li><li>Solar-heated showers and baths in every room</li><li>Headboards and cabinet doors with abaca fiber woven by the local Eskaya tribe</li></ul>
+        <p class="rate-note">Room types and rates: ask us by email or phone.</p>
+        <button class="btn btn-clay" data-preset="room">Ask about a room</button>
+      </div>
+    </div>
+    <div class="panel" role="tabpanel" id="x1" aria-labelledby="t1" hidden>
+      <div class="media"><img src="assets/coffee-table.webp" width="900" height="900" alt="A small cup of coffee on a round dark wooden table, seen from above" loading="lazy"><p class="cap">Concept photo.</p></div>
+      <div class="body">
+        <p class="eyebrow">On site</p>
+        <h3>The Coffee Shop</h3>
+        <p class="q">“Serving up delicious organic Boholano food”</p>
+        <ul><li>The manor's own Coffee Shop</li><li>Boholano food</li></ul>
+        <p class="rate-note">Menu and serving times: ask us.</p>
+        <button class="btn btn-clay" data-preset="room">Ask about a stay</button>
+      </div>
+    </div>
+    <div class="panel" role="tabpanel" id="x2" aria-labelledby="t2" hidden>
+      <div class="media"><svg viewBox="0 0 600 420" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="600" height="420" fill="#3b2317"/><g fill="none" stroke="#c9a46f" stroke-width="3"><circle cx="300" cy="210" r="30"/><circle cx="300" cy="210" r="70" opacity=".8"/><circle cx="300" cy="210" r="115" opacity=".55"/><circle cx="300" cy="210" r="165" opacity=".35"/><circle cx="300" cy="210" r="220" opacity=".2"/><circle cx="300" cy="210" r="280" opacity=".1"/></g><circle cx="300" cy="210" r="12" fill="#c9613f"/></svg><p class="cap">Concept illustration.</p></div>
+      <div class="body">
+        <p class="eyebrow">On call</p>
+        <h3>Massage &amp; reflexology</h3>
+        <p class="q">On-call massage and reflexology.</p>
+        <ul><li>Massage, on call</li><li>Reflexology, on call</li></ul>
+        <p class="rate-note">How to book a session: ask us.</p>
+        <button class="btn btn-clay" data-preset="massage">Ask about massage</button>
+      </div>
+    </div>
+    <div class="panel" role="tabpanel" id="x3" aria-labelledby="t3" hidden>
+      <div class="media"><svg viewBox="0 0 600 420" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="600" height="420" fill="#eadcc4"/><rect x="110" y="184" width="380" height="52" rx="26" fill="#3b2317"/><g fill="#b0442a"><circle cx="160" cy="146" r="16"/><circle cx="240" cy="146" r="16"/><circle cx="320" cy="146" r="16"/><circle cx="400" cy="146" r="16"/><circle cx="160" cy="274" r="16"/><circle cx="240" cy="274" r="16"/><circle cx="320" cy="274" r="16"/><circle cx="400" cy="274" r="16"/></g><circle cx="76" cy="210" r="16" fill="#c9a46f"/><circle cx="524" cy="210" r="16" fill="#c9a46f"/></svg><p class="cap">Concept illustration.</p></div>
+      <div class="body">
+        <p class="eyebrow">Events</p>
+        <h3>Function room</h3>
+        <p class="q">A function room for gatherings at the manor.</p>
+        <ul><li>A function room on site</li><li>Size, set-up and dates: ask us</li></ul>
+        <p class="rate-note">Rates and availability: ask us by email or phone.</p>
+        <button class="btn btn-clay" data-preset="function">Ask about the function room</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WALK ============ -->
+<section class="walk sec" id="walk">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow rv">On foot</p>
+      <h2 class="rv">Leave the car. <em>Walk.</em></h2>
+      <p class="lede rv">The manor's homepage says it is “walking distance to the Cathedral, Rizal Park, Capitol”. Tap a stop.</p>
+    </div>
+    <div class="street on-dark rv">
+      <svg class="road" id="road" viewBox="0 0 1000 150" aria-hidden="true">
+        <path d="M40 92 C 220 40, 320 130, 500 86 S 800 40, 960 90" fill="none" stroke="#4d3021" stroke-width="22" stroke-linecap="round"/>
+        <path id="roadDash" d="M40 92 C 220 40, 320 130, 500 86 S 800 40, 960 90" fill="none" stroke="#c9a46f" stroke-width="2.5" stroke-dasharray="2 12" stroke-linecap="round"/>
+        <path id="roadLit" d="M40 92 C 220 40, 320 130, 500 86 S 800 40, 960 90" fill="none" stroke="#c9613f" stroke-width="4" stroke-linecap="round" stroke-dasharray="1200" stroke-dashoffset="1200" style="transition:stroke-dashoffset .9s cubic-bezier(.22,1,.36,1)"/>
+        <g transform="translate(40 92)"><circle r="16" fill="#c9a46f"/><circle r="6" fill="#2a1810"/></g>
+        <g class="sp" data-k="0" transform="translate(347 96)"><circle class="pin-dot" r="12" fill="#f6ecdb"/><path d="M-6 -34v-14l6-8 6 8v14z" fill="#e2c793"/><rect x="-2" y="-46" width="4" height="5" fill="#2a1810"/></g>
+        <g class="sp" data-k="1" transform="translate(653 66)"><circle class="pin-dot" r="12" fill="#f6ecdb"/><circle cy="-38" r="12" fill="#e2c793"/><rect x="-1.5" y="-28" width="3" height="10" fill="#e2c793"/></g>
+        <g class="sp" data-k="2" transform="translate(960 90)"><circle class="pin-dot" r="12" fill="#f6ecdb"/><path d="M-12 -24h24v-6h-24z M-9 -30a9 9 0 0118 0z" fill="#e2c793"/></g>
+      </svg>
+      <div class="stops">
+        <div class="stop home" aria-hidden="false"><small>Start</small><b>Darunday Manor</b></div>
+        <button class="stop" data-k="0" aria-pressed="false"><small>Stop 1</small><b>The Cathedral</b></button>
+        <button class="stop" data-k="1" aria-pressed="false"><small>Stop 2</small><b>Rizal Park</b></button>
+        <button class="stop" data-k="2" aria-pressed="false"><small>Stop 3</small><b>The Capitol</b></button>
+      </div>
+      <div class="walk-note" id="walkNote" aria-live="polite">
+        <span class="big">On foot</span>
+        <p><q>walking distance to the Cathedral, Rizal Park, Capitol</q><br>As the manor's homepage puts it. Ask us at the house for the way.</p>
+      </div>
+      <p class="cap" style="color:var(--cream-55);margin-top:14px">Illustration, not to scale: the stops are evenly spaced and do not show real distances or routes.</p>
+    </div>
+    <div class="arrive rv">
+      <div><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 24l32-10-4-4-10 4-10-8-4 2 7 9-8 3-4-3-2 1z"/><path d="M4 34h32"/></svg><div><b>10–15 minutes</b><p>by car from the airport, as the manor's page says.</p></div></div>
+      <div><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 26h28l-4 8H10z"/><path d="M12 26V14h16v12M20 14V6"/><path d="M4 36c4 0 4-2 8-2s4 2 8 2 4-2 8-2 4 2 8 2"/></svg><div><b>10–15 minutes</b><p>by car from the pier, as the manor's page says.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ BOOKING HELPER ============ -->
+<section class="book sec on-dark" id="book">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow rv">Request a stay</p>
+      <h2 class="rv">Three taps, <em>one ready email.</em></h2>
+      <p class="lede rv">Pick your nights, guests and rooms. We write the email for you, addressed to reservations@darundaymanor.com. You send it from your own email app.</p>
+    </div>
+    <div class="helper rv" id="helper">
+      <ol class="steps" id="steps">
+        <li class="cur"><i>1</i><span>Nights<em id="s0v">Not chosen</em></span></li>
+        <li><i>2</i><span>Guests<em id="s1v">Not chosen</em></span></li>
+        <li><i>3</i><span>Rooms<em id="s2v">Not chosen</em></span></li>
+        <li><i>4</i><span>Your email<em>Ready to send</em></span></li>
+        <li class="so-far">This opens your own email app. Nothing is sent or stored by this page.</li>
+      </ol>
+      <div class="pane" id="pane" aria-live="polite"></div>
+    </div>
+    <div class="nojs-book">
+      <h3 style="font-size:30px;margin-bottom:10px">Ask us directly</h3>
+      <p>Email <a href="mailto:reservations@darundaymanor.com">reservations@darundaymanor.com</a> or call <a href="tel:+63384122512">+63 (38) 412-2512</a>, <a href="tel:+639392875670">+63 939-287-5670</a> or <a href="tel:+639167162983">+63 916-716-2983</a>.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FIND US ============ -->
+<section class="find sec" id="find">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow rv">Find us</p>
+      <h2 class="rv">22 J. A. Clarin St., <em>Tagbilaran City.</em></h2>
+      <p class="lede rv">Call the landline or one of the two mobiles, or email reservations. The map loads only when you ask for it.</p>
+    </div>
+    <div class="find-grid">
+      <div class="card rv">
+        <p class="eyebrow">Address</p>
+        <p class="addr">Darunday Manor<br>22 J. A. Clarin St.,<br>Tagbilaran City, Bohol</p>
+        <div class="lines">
+          <div class="line"><div><small>Landline</small><a class="v" href="tel:+63384122512">+63 (38) 412-2512</a></div><button class="mini cp" data-copy="+63 (38) 412-2512">Copy</button><a class="mini call" href="tel:+63384122512"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2"/></svg>Call</a></div>
+          <div class="line"><div><small>Mobile</small><a class="v" href="tel:+639392875670">+63 939-287-5670</a></div><button class="mini cp" data-copy="+63 939-287-5670">Copy</button><a class="mini call" href="tel:+639392875670"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2"/></svg>Call</a></div>
+          <div class="line"><div><small>Mobile</small><a class="v" href="tel:+639167162983">+63 916-716-2983</a></div><button class="mini cp" data-copy="+63 916-716-2983">Copy</button><a class="mini call" href="tel:+639167162983"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2"/></svg>Call</a></div>
+          <div class="line em-line"><div><small>Reservations email</small><a class="v em" href="mailto:reservations@darundaymanor.com">reservations@darundaymanor.com</a></div><button class="mini cp" data-copy="reservations@darundaymanor.com">Copy</button><a class="mini call" href="mailto:reservations@darundaymanor.com">Email</a></div>
+        </div>
+      </div>
+      <div class="map rv" id="map">
+        <div class="map-face" id="mapFace">
+          <svg class="plan" viewBox="0 0 600 440" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="600" height="440" fill="#2a1810"/><g stroke="#4d3021" stroke-width="16" fill="none"><path d="M-20 120h640M-20 300h640M140 -20v480M420 -20v480"/></g><g stroke="#3b2317" stroke-width="6" fill="none"><path d="M-20 210h640M280 -20v480"/></g><g transform="translate(300 130)"><circle r="46" fill="#b0442a" opacity=".25"/><circle r="22" fill="#b0442a"/><circle r="7" fill="#f6ecdb"/></g></svg>
+          <p class="eyebrow" style="color:var(--abaca-2)">Illustration · tap to load the real map</p>
+          <p style="font:600 30px/1.1 var(--serif);color:var(--cream)">Darunday Manor, Tagbilaran City</p>
+          <div class="btns">
+            <button class="btn btn-clay" id="showMap">Show map</button>
+            <a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&amp;query=Darunday+Manor+Tagbilaran+City" target="_blank" rel="noopener">Get directions</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="faq">
+      <div><p class="eyebrow rv">Good to know</p><h2 class="rv" style="font-size:clamp(34px,4vw,54px);margin-top:14px">Questions, <em>answered plainly.</em></h2></div>
+      <div class="rv">
+        <details><summary>How many rooms are there?</summary><p>Sixteen (16) air-conditioned rooms, each room with solar-heated showers and baths.</p></details>
+        <details><summary>What are your rates?</summary><p>Rates are not listed on this page. Email reservations@darundaymanor.com or call +63 (38) 412-2512 and we'll tell you.</p></details>
+        <details><summary>Is there food at the manor?</summary><p>Yes: the Coffee Shop, “Serving up delicious organic Boholano food”.</p></details>
+        <details><summary>Can I book a massage?</summary><p>The manor offers on-call massage and reflexology. Ask us when you book.</p></details>
+        <details><summary>Do you host events?</summary><p>There is a function room. Email or call us with your date and group.</p></details>
+        <details><summary>How far is it from the airport or pier?</summary><p>10–15 minutes by car from the airport or pier.</p></details>
+        <details><summary>What can I walk to?</summary><p>The manor's homepage says it is “walking distance to the Cathedral, Rizal Park, Capitol”.</p></details>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <span class="brand"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="6.5" fill="#b0442a"/><g stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M16 2.5v5M16 24.5v5M2.5 16h5M24.5 16h5M6.5 6.5l3.4 3.4M22.1 22.1l3.4 3.4M6.5 25.5l3.4-3.4M22.1 9.9l3.4-3.4"/></g></svg>Darunday Manor</span>
+        <p>A pension house with an old world charm, at the heart of Tagbilaran City, Bohol. Opened in October 2006.</p>
+      </div>
+      <div><h4>Contact</h4><a href="tel:+63384122512">+63 (38) 412-2512</a><a href="tel:+639392875670">+63 939-287-5670</a><a href="tel:+639167162983">+63 916-716-2983</a><a href="mailto:reservations@darundaymanor.com">reservations@darundaymanor.com</a></div>
+      <div><h4>Visit</h4><p>22 J. A. Clarin St.,<br>Tagbilaran City, Bohol</p><a href="https://www.google.com/maps/search/?api=1&amp;query=Darunday+Manor+Tagbilaran+City" target="_blank" rel="noopener">Get directions</a></div>
+    </div>
+    <div class="legal">
+      <span>Concept redesign by Jeig Torio · not the business's official website</span>
+      <span>Photos are stock concept placeholders. The woven sun, gallery panels, street strip and map face are concept illustrations.</span>
+    </div>
+  </div>
+</footer>
+
+<nav class="cbar" id="cbar" aria-label="Quick contact">
+  <a href="tel:+63384122512"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2"/></svg>Call</a>
+  <a href="mailto:reservations@darundaymanor.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>Email</a>
+  <a href="#book">Request a stay</a>
+</nav>
+
+<script>
+(()=>{
+const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(!RM) document.body.classList.add('motion');
+const EMAIL='reservations@darundaymanor.com', TEL='+63384122512';
+
+/* ---------- LOOM ---------- */
+const loom=$('#loom'), stage=$('#stage'), cl=$('#cl'), cr=$('#cr');
+const doorL=$('.door.l'), doorR=$('.door.r');
+let canvasOK=false;
+try{ canvasOK=!!document.createElement('canvas').getContext('2d'); }catch(e){}
+const PIN=canvasOK && !RM;
+document.body.classList.add(PIN?'pin':'no-pin');
+if(!canvasOK) document.body.classList.add('no-canvas');
+
+const off=document.createElement('canvas'); const ox=off.getContext&&off.getContext('2d');
+let W=0,H=0,DPR=1,S=20,NC=0,NR=0,cx=0,cy=0,Rc=0,warpJ=[],weftJ=[],delay=[];
+let pw=0, introF=0, state={pf:0,ps:0,pd:0}, dirty=true;
+function rnd(i){const x=Math.sin(i*127.1+311.7)*43758.5453;return x-Math.floor(x)}
+function setup(){
+  W=stage.clientWidth; H=stage.clientHeight; DPR=Math.min(2,devicePixelRatio||1);
+  S=Math.max(12,Math.min(24,W/56));
+  NC=Math.ceil(W/S)+1; NR=Math.ceil(H/S)+1;
+  const phone=W<700;
+  cx=phone?W*.5:W*.7; cy=phone?H*.33:H*.47;
+  Rc=(phone?Math.min(W*.2,H*.13):Math.min(W,H)*.15)/S;
+  warpJ=[];weftJ=[];delay=[];
+  for(let i=0;i<NC;i++){warpJ.push(rnd(i)*.14-.07);delay.push(rnd(i+99)*.55)}
+  for(let j=0;j<NR;j++)weftJ.push(rnd(j+500)*.12-.06);
+  off.width=Math.round(W*DPR); off.height=Math.round(H*DPR);
+  for(const c of [cl,cr]){c.width=Math.round(W/2*DPR)+2;c.height=Math.round(H*DPR)}
+  dirty=true;
+}
+const C={bg:[34,19,12],warp:[176,140,92],weft:[214,186,138],clay:[176,68,42],clay2:[201,97,63],cream:[240,224,196],dark:[58,32,20],gold:[222,170,92]};
+function mix(a,b,t){return [a[0]+(b[0]-a[0])*t,a[1]+(b[1]-a[1])*t,a[2]+(b[2]-a[2])*t]}
+function sh(c,k){return [c[0]*(1+k),c[1]*(1+k),c[2]*(1+k)]}
+function rgb(c){return 'rgb('+(c[0]|0)+','+(c[1]|0)+','+(c[2]|0)+')'}
+function sunCol(i,j){
+  const x=(i+.5)-cx/S, y=(j+.5)-cy/S, d=Math.hypot(x,y), a=Math.atan2(y,x);
+  if(d<Rc*.38) return C.dark;
+  if(d<Rc*.62) return ((i+j)%2?C.gold:C.clay);
+  if(d<Rc) return C.clay;
+  if(d<Rc*1.22) return (((i+j)>>0)%3===0?C.cream:C.dark);
+  if(d<Rc*2.25){
+    const seg=((a/(Math.PI*2))*16+16+.5)%16; const f=Math.abs(seg-Math.round(seg)); // 0 at ray centre
+    const width=.42*(1-(d-Rc*1.22)/(Rc*1.03));
+    if(f<width) return (Math.round(seg)%2?C.clay2:C.clay);
+  }
+  if(d>Rc*2.5&&d<Rc*2.7) return C.gold;
+  return null;
+}
+let sunMap=null;
+function buildSun(){sunMap=[];for(let j=0;j<NR;j++){const r=[];for(let i=0;i<NC;i++){const c=sunCol(i,j);const x=(i+.5)-cx/S,y=(j+.5)-cy/S;r.push(c?{c,d:Math.hypot(x,y)/(Rc*2.7)}:null)}sunMap.push(r)}}
+function render(){
+  if(!ox) return;
+  const g=ox; g.setTransform(DPR,0,0,DPR,0,0);
+  g.fillStyle=rgb(C.bg); g.fillRect(0,0,W,H);
+  const t=S*.8, pad=(S-t)/2, {pf,ps}=state;
+  // warp threads (vertical)
+  for(let i=0;i<NC;i++){
+    const len=Math.max(0,Math.min(1,(pw*1.55-delay[i])/1))*H; if(len<=0) continue;
+    const x=i*S+pad;
+    g.fillStyle=rgb(sh(C.warp,warpJ[i])); g.fillRect(x,0,t,len);
+    g.fillStyle='rgba(255,240,210,.16)'; g.fillRect(x+t*.3,0,t*.22,len);
+    g.fillStyle='rgba(0,0,0,.18)'; g.fillRect(x+t*.82,0,t*.18,len);
+  }
+  // weft rows + over/under
+  const span=NR+8;
+  for(let j=0;j<NR;j++){
+    const rp=Math.max(0,Math.min(1,(pf*span-j)/8)); if(rp<=0) continue;
+    const y=j*S+pad, ltr=j%2===0, w=rp*W, x0=ltr?0:W-w;
+    for(let i=0;i<NC;i++){
+      const xc=i*S; if(xc+S<x0||xc>x0+w) continue;
+      const sc=sunMap[j][i]; let base=sh(C.weft,weftJ[j]+rnd(i*31+j*7)*.12-.06);
+      let sunT=0;
+      if(sc){ sunT=Math.max(0,Math.min(1,(ps*1.6-sc.d*.6))); base=mix(base,sc.c,sunT); }
+      const over=(i+j)%2===0; // weft on top
+      if(over){
+        const cx0=Math.max(xc,x0), cx1=Math.min(xc+S,x0+w);
+        g.fillStyle=rgb(base); g.fillRect(cx0,y,cx1-cx0,t);
+        g.fillStyle='rgba(255,240,210,.17)'; g.fillRect(cx0,y+t*.25,cx1-cx0,t*.2);
+        g.fillStyle='rgba(0,0,0,.22)'; g.fillRect(cx0,y+t*.8,cx1-cx0,t*.2);
+        // shadow on the warp edges
+        g.fillStyle='rgba(0,0,0,.25)'; g.fillRect(cx0,y,1.2,t);
+        g.fillStyle='rgba(60,30,10,.18)'; g.fillRect(cx0,y+t*.58,cx1-cx0,1);
+      }else{
+        // weft passes under: tiny visible gaps either side of the warp
+        const cx0=Math.max(xc,x0), cx1=Math.min(xc+S,x0+w);
+        g.fillStyle=rgb(sh(base,-.35));
+        g.fillRect(cx0,y,Math.min(pad,cx1-cx0),t); g.fillRect(Math.max(cx0,xc+S-pad),y,Math.max(0,Math.min(pad,cx1-(xc+S-pad))),t);
+        // tint the warp float when sun forms (dyed warp)
+        if(sc&&sunT>0){ g.fillStyle=rgb(mix(sh(C.warp,warpJ[i]),sc.c,sunT*.85)); g.fillRect(xc+pad,y-pad,t,S);
+          g.fillStyle='rgba(255,240,210,.14)'; g.fillRect(xc+pad+t*.3,y-pad,t*.22,S);}
+        else{ g.fillStyle='rgba(0,0,0,.12)'; g.fillRect(xc+pad,y-pad,t,1.5); }
+      }
+    }
+  }
+  // warm light: multiply falloff from the sun, then a soft glow as the sun forms
+  const sx=cx, sy=cy, R=Math.max(W,H)*.95;
+  g.globalCompositeOperation='multiply';
+  const lg=g.createRadialGradient(sx,sy,0,sx,sy,R);
+  lg.addColorStop(0,'#ffffff'); lg.addColorStop(.22,'#f1dfc6'); lg.addColorStop(.55,'#9c6f50'); lg.addColorStop(1,'#3a2214');
+  g.fillStyle=lg; g.fillRect(0,0,W,H);
+  g.globalCompositeOperation='screen';
+  const gg=g.createRadialGradient(sx,sy,0,sx,sy,Rc*S*2.6);
+  gg.addColorStop(0,'rgba(255,170,90,'+(.08+.22*ps)+')'); gg.addColorStop(1,'rgba(255,170,90,0)');
+  g.fillStyle=gg; g.fillRect(0,0,W,H);
+  g.globalCompositeOperation='source-over';
+  // blit halves
+  const hw=Math.round(W/2*DPR);
+  const a=cl.getContext('2d'), b=cr.getContext('2d');
+  a.clearRect(0,0,cl.width,cl.height); b.clearRect(0,0,cr.width,cr.height);
+  a.drawImage(off,0,0,hw+2,off.height,0,0,hw+2,off.height);
+  b.drawImage(off,off.width-(cr.width),0,cr.width,off.height,0,0,cr.width,off.height);
+}
+function ease(t){return t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2}
+const heroCopy=$('#heroCopy'), scrim=$('#scrim'), cue=$('#cue'), tag=$('#illusTag'), meter=$$('#meter span');
+let lastP=-1;
+function progress(){
+  if(!PIN) return 1;
+  const r=loom.getBoundingClientRect(); const total=loom.offsetHeight-stage.offsetHeight;
+  return Math.max(0,Math.min(1,-r.top/total));
+}
+function applyScroll(){
+  const p=progress(); if(p===lastP&&!dirty) return; lastP=p;
+  const pf=Math.max(introF,Math.min(1,p/.42)), ps=Math.max(0,Math.min(1,(p-.3)/.3)), pd=Math.max(0,Math.min(1,(p-.66)/.28));
+  if(Math.abs(pf-state.pf)>.0005||Math.abs(ps-state.ps)>.0005||dirty){state.pf=pf;state.ps=ps;render();dirty=false}
+  state.pd=pd; const e=ease(pd), ang=e*104;
+  doorL.style.transform='rotateY('+(-ang)+'deg)'; doorR.style.transform='rotateY('+ang+'deg)';
+  $$('.shade').forEach(s=>s.style.opacity=Math.min(1,e*1.6));
+  $$('.door .edge').forEach(s=>s.style.opacity=Math.min(1,e*8));
+  const fade=1-Math.min(1,pd*3);
+  heroCopy.style.opacity=fade; heroCopy.style.transform='translateY('+(-pd*60)+'px)'; heroCopy.style.pointerEvents=fade<.2?'none':'';
+  heroCopy.style.visibility=fade<=0?'hidden':'';
+  scrim.style.opacity=fade; tag.style.opacity=fade; cue.style.opacity=Math.max(0,1-p*8);
+  $('#meter').style.opacity=fade;
+  const st=p<.02?0:p<.42?1:p<.62?2:3; meter.forEach((m,k)=>m.classList.toggle('on',k===st));
+  $('#doors').style.visibility=pd>=.999?'hidden':'';
+}
+if(canvasOK){
+  setup(); buildSun();
+  if(RM){ pw=1; state={pf:1,ps:1,pd:0}; render(); $('#poster').style.display='none'; }
+  else{
+    const t0=performance.now();
+    (function intro(now){ const k=(now-t0)/1500; pw=Math.min(1,k); introF=Math.max(0,Math.min(1,(k-.55)/1.1))*.2; dirty=true; applyScroll(); if(k<1.7) requestAnimationFrame(intro); })(t0);
+    $('#poster').style.display='none';
+    let tick=false;
+    addEventListener('scroll',()=>{ if(!tick){tick=true;requestAnimationFrame(()=>{tick=false;applyScroll()})} },{passive:true});
+  }
+  let rt; addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(()=>{const w=stage.clientWidth;if(Math.abs(w-W)<2&&Math.abs(stage.clientHeight-H)<120)return;setup();buildSun();dirty=true;if(RM){render()}else applyScroll()},150)});
+  window.__loom={poster(w,h){pw=1;state.pf=1;state.ps=1;dirty=false;render();return off.toDataURL('image/webp',.86)},set(p){window.scrollTo(0,loom.offsetTop+p*(loom.offsetHeight-stage.offsetHeight))}};
+}
+
+/* ---------- nav, progress, menu, call bar ---------- */
+const nav=$('#nav'), prog=$('#progress'), cbar=$('#cbar');
+function onScroll(){
+  const y=scrollY, docH=document.documentElement.scrollHeight-innerHeight;
+  prog.style.transform='scaleX('+(docH>0?y/docH:0)+')';
+  const heroEnd=loom.offsetTop+loom.offsetHeight-innerHeight*.5;
+  const inside=PIN&&state.pd>.6;
+  nav.classList.toggle('solid', y>heroEnd-innerHeight*.5 || inside || !PIN&&y>loom.offsetHeight-80);
+  cbar.classList.toggle('show', y>innerHeight*.6);
+}
+addEventListener('scroll',onScroll,{passive:true}); onScroll();
+const menu=$('#menu'), burger=$('#burger');
+function openMenu(o){menu.classList.toggle('open',o);burger.setAttribute('aria-expanded',o);document.body.style.overflow=o?'hidden':'';if(o)$('#menuClose').focus();else burger.focus()}
+burger.onclick=()=>openMenu(true); $('#menuClose').onclick=()=>openMenu(false);
+$$('#menu a').forEach(a=>a.addEventListener('click',()=>{menu.classList.remove('open');document.body.style.overflow='';burger.setAttribute('aria-expanded',false)}));
+
+/* reveal */
+if(!RM&&'IntersectionObserver' in window){
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
+  $$('.rv').forEach((el,i)=>{el.style.transitionDelay=((i%4)*.07)+'s';io.observe(el)});
+}else $$('.rv').forEach(e=>e.classList.add('in'));
+
+/* ---------- gallery lightbox ---------- */
+const PIECES=[
+ ['Woven sun','The house names an Aztec motif among its details, and the lobby holds a painting titled “Aztec Sun”. This frame is our own abstract sun, not that painting.','From the manor\'s about page.'],
+ ['Abaca grid','Headboards and cabinet doors with “abaca fiber woven by the local Eskaya tribe”.','Quoted from the manor\'s about page.'],
+ ['Tile rhythm','The roof is laid with clay roof tiles imported from Portugal.','From the manor\'s about page.'],
+ ['Sixteen','“sixteen (16) air-conditioned rooms, each room with solar-heated showers and baths”.','Quoted from the manor\'s about page.'],
+ ['Cup & circle','The manor\'s Coffee Shop: “Serving up delicious organic Boholano food”.','Quoted from the manor\'s about page.'],
+ ['The open door','“Opened in October 2006, Darunday Manor is located at the heart of Tagbilaran City, Bohol.”','Quoted from the manor\'s about page.'],
+ ['Slow ripples','On-call massage and reflexology. Ask us when you book.','From the manor\'s about page.'],
+ ['The long table','The manor has a function room. Email or call to ask about dates and group size.','From the manor\'s about page.']
+];
+const lb=$('#lb'), pieces=$$('.piece'); let cur=0, lastFocus=null;
+function showPiece(i){
+  cur=(i+PIECES.length)%PIECES.length; const p=PIECES[cur];
+  $('#lbArt').innerHTML=pieces[cur].querySelector('svg').outerHTML;
+  $('#lbNo').textContent='No. 0'+(cur+1); $('#lbTitle').textContent=p[0]; $('#lbNote').textContent=p[1]; $('#lbSrc').textContent=p[2];
+  $('#lbCount').textContent=(cur+1)+' / '+PIECES.length;
+}
+function openLb(i){lastFocus=document.activeElement;showPiece(i);lb.classList.add('open');document.body.style.overflow='hidden';$('#lbClose').focus()}
+function closeLb(){lb.classList.remove('open');document.body.style.overflow='';lastFocus&&lastFocus.focus()}
+pieces.forEach((b,i)=>b.addEventListener('click',()=>openLb(i)));
+$('#lbClose').onclick=closeLb; $('#lbPrev').onclick=()=>showPiece(cur-1); $('#lbNext').onclick=()=>showPiece(cur+1);
+lb.addEventListener('click',e=>{if(e.target===lb)closeLb()});
+addEventListener('keydown',e=>{
+  if(lb.classList.contains('open')){ if(e.key==='Escape')closeLb(); if(e.key==='ArrowRight')showPiece(cur+1); if(e.key==='ArrowLeft')showPiece(cur-1);
+    if(e.key==='Tab'){const f=$$('button',lb);const i=f.indexOf(document.activeElement);if(e.shiftKey&&i<=0){e.preventDefault();f[f.length-1].focus()}else if(!e.shiftKey&&i===f.length-1){e.preventDefault();f[0].focus()}} }
+  else if(menu.classList.contains('open')&&e.key==='Escape') openMenu(false);
+});
+let sx=null; lb.addEventListener('touchstart',e=>{sx=e.touches[0].clientX},{passive:true});
+lb.addEventListener('touchend',e=>{if(sx==null)return;const dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>50)showPiece(cur+(dx<0?1:-1));sx=null});
+
+/* ---------- explorer tabs ---------- */
+const tabs=$$('.tab');
+function selTab(k,focus){tabs.forEach((t,i)=>{const on=i===k;t.setAttribute('aria-selected',on);t.tabIndex=on?0:-1;$('#x'+i).hidden=!on});if(focus)tabs[k].focus()}
+tabs.forEach((t,i)=>{t.onclick=()=>selTab(i);t.onkeydown=e=>{if(e.key==='ArrowRight'){e.preventDefault();selTab((i+1)%4,true)}if(e.key==='ArrowLeft'){e.preventDefault();selTab((i+3)%4,true)}if(e.key==='Home'){e.preventDefault();selTab(0,true)}if(e.key==='End'){e.preventDefault();selTab(3,true)}}});
+
+/* ---------- walk strip ---------- */
+const STOPS=[
+ ['Stop 1','The Cathedral'],['Stop 2','Rizal Park'],['Stop 3','The Capitol']
+];
+const lit=$('#roadLit'), L=1200;
+function pickStop(k){
+  $$('.stop[data-k]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.k===k));
+  $$('.sp').forEach(g=>{const on=+g.dataset.k===k;const c=g.querySelector('circle');c.setAttribute('fill',on?'#c9613f':'#f6ecdb');c.setAttribute('r',on?16:12)});
+  lit.style.strokeDashoffset=L-L*[.33,.66,1][k];
+  $('#walkNote').innerHTML='<span class="big">'+STOPS[k][1]+'</span><p>Listed on the manor\'s homepage among the places within <q>walking distance</q>. We have not added minutes or metres: ask us at the house for the way.</p>';
+}
+$$('.stop[data-k]').forEach(b=>b.onclick=()=>pickStop(+b.dataset.k));
+$$('.sp').forEach(g=>{g.style.cursor='pointer';g.addEventListener('click',()=>pickStop(+g.dataset.k))});
+
+/* ---------- booking helper ---------- */
+const pane=$('#pane'), stepsLi=$$('#steps li');
+const BK={step:0,nights:null,guests:null,rooms:null,extras:new Set()};
+const NIGHTS=['1','2','3','4','5','6','7+'], GUESTS=['1','2','3','4','5','6+'], ROOMS=['One room','Two rooms','Three or more rooms','Not sure yet'];
+const EXTRAS=[['function','Ask about the function room'],['massage','Ask about on-call massage']];
+function chips(list,val,key){return '<div class="chips big">'+list.map(v=>'<button class="chip" data-'+key+'="'+v+'" aria-pressed="'+(v===val)+'">'+v+'</button>').join('')+'</div>'}
+function compose(){
+  const n=BK.nights, g=BK.guests;
+  const subj='Stay request: '+n+(n==='1'?' night':' nights')+', '+g+(g==='1'?' guest':' guests');
+  let body='Hello Darunday Manor,\n\nI would like to ask about a stay.\n\nNights: '+n+'\nGuests: '+g+'\nRooms: '+BK.rooms+'\n';
+  if(BK.extras.has('function')) body+='\nI would also like to ask about the function room.';
+  if(BK.extras.has('massage')) body+='\nI would also like to ask about on-call massage and reflexology.';
+  body+='\n\nCould you tell me which dates are available and your current rates?\n\nThank you.';
+  return {subj,body};
+}
+function draw(){
+  stepsLi.forEach((li,i)=>{li.classList.toggle('cur',i===BK.step);li.classList.toggle('done',i<BK.step)});
+  $('#s0v').textContent=BK.nights?BK.nights+(BK.nights==='1'?' night':' nights'):'Not chosen';
+  $('#s1v').textContent=BK.guests?BK.guests+(BK.guests==='1'?' guest':' guests'):'Not chosen';
+  $('#s2v').textContent=BK.rooms||'Not chosen';
+  let h='';
+  if(BK.step===0) h='<p class="eyebrow">Step 1 of 3</p><h3>How many nights?</h3><p class="hint">Pick one. You can change it later.</p>'+chips(NIGHTS,BK.nights,'n');
+  if(BK.step===1) h='<p class="eyebrow">Step 2 of 3</p><h3>How many guests?</h3><p class="hint">Everyone staying, including children.</p>'+chips(GUESTS,BK.guests,'g');
+  if(BK.step===2) h='<p class="eyebrow">Step 3 of 3</p><h3>What do you need?</h3><p class="hint">How many rooms, plus anything else to ask about.</p>'+chips(ROOMS,BK.rooms,'r')+'<p class="sub">Also ask about (optional)</p><div class="chips">'+EXTRAS.map(x=>'<button class="chip" data-x="'+x[0]+'" aria-pressed="'+BK.extras.has(x[0])+'">'+x[1]+'</button>').join('')+'</div>';
+  if(BK.step===3){
+    const m=compose(); const href='mailto:'+EMAIL+'?subject='+encodeURIComponent(m.subj)+'&body='+encodeURIComponent(m.body);
+    h='<p class="eyebrow">Your email is ready</p><h3>Check it, then send it.</h3><p class="msg-to"><b>To:</b> '+EMAIL+' &nbsp;·&nbsp; <b>Subject:</b> '+m.subj+'</p><pre class="msg" id="msg">'+m.body+'</pre><div class="out"><a class="btn btn-clay" id="sendMail" href="'+href+'">Open in my email app</a><button class="btn btn-line" id="copyMsg">Copy message</button><a class="btn btn-line" href="tel:'+TEL+'">Call instead</a></div><p class="privacy">This opens your own email app. Nothing is sent or stored by this page.</p>';
+  }
+  const nextOK=(BK.step===2&&BK.rooms);
+  h+='<div class="pane-foot"><button class="back" id="back" '+(BK.step===0?'disabled':'')+'>Back</button>'+(BK.step===2?'<button class="btn btn-clay" id="next" '+(nextOK?'':'disabled style="opacity:.45;pointer-events:none"')+'>Write my email</button>':BK.step===3?'<button class="back" id="restart">Start again</button>':'')+'</div>';
+  pane.innerHTML=h;
+  $$('[data-n]',pane).forEach(b=>b.onclick=()=>{BK.nights=b.dataset.n;BK.step=1;draw();focusPane()});
+  $$('[data-g]',pane).forEach(b=>b.onclick=()=>{BK.guests=b.dataset.g;BK.step=2;draw();focusPane()});
+  $$('[data-r]',pane).forEach(b=>b.onclick=()=>{BK.rooms=b.dataset.r;draw();$('#next',pane)&&$('#next',pane).focus()});
+  $$('[data-x]',pane).forEach(b=>b.onclick=()=>{const k=b.dataset.x;BK.extras.has(k)?BK.extras.delete(k):BK.extras.add(k);b.setAttribute('aria-pressed',BK.extras.has(k))});
+  const bk=$('#back',pane); if(bk) bk.onclick=()=>{BK.step=Math.max(0,BK.step-1);draw();focusPane()};
+  const nx=$('#next',pane); if(nx) nx.onclick=()=>{BK.step=3;draw();focusPane()};
+  const rs=$('#restart',pane); if(rs) rs.onclick=()=>{BK.step=0;BK.nights=BK.guests=BK.rooms=null;BK.extras.clear();draw();focusPane()};
+  const cp=$('#copyMsg',pane); if(cp) cp.onclick=()=>{const m=compose();copy('To: '+EMAIL+'\nSubject: '+m.subj+'\n\n'+m.body,cp,'Copy message')};
+}
+function focusPane(){const f=pane.querySelector('h3');if(f){f.tabIndex=-1;f.focus({preventScroll:true})}}
+draw();
+function preset(kind){
+  BK.extras.clear(); if(kind==='function')BK.extras.add('function'); if(kind==='massage')BK.extras.add('massage');
+  BK.step=BK.nights?(BK.guests?2:1):0; draw(); $('#book').scrollIntoView({behavior:RM?'auto':'smooth'});
+}
+$$('[data-preset]').forEach(b=>b.onclick=()=>preset(b.dataset.preset));
+
+/* ---------- copy ---------- */
+function copy(text,btn,label){
+  const done=()=>{btn.textContent='Copied';btn.classList.add('copied');setTimeout(()=>{btn.textContent=label;btn.classList.remove('copied')},1800)};
+  let okc=false; try{okc=fallback(text)}catch(e){}
+  if(!okc&&navigator.clipboard){navigator.clipboard.writeText(text).catch(()=>{})}
+  done();
+}
+function fallback(text){const t=document.createElement('textarea');t.value=text;t.setAttribute('readonly','');t.style.position='fixed';t.style.opacity='0';document.body.appendChild(t);t.select();let r=false;try{r=document.execCommand('copy')}catch(e){}t.remove();return r}
+$$('[data-copy]').forEach(b=>b.onclick=()=>copy(b.dataset.copy,b,'Copy'));
+
+/* ---------- map ---------- */
+$('#showMap').onclick=()=>{
+  const f=document.createElement('iframe');
+  f.src='https://www.google.com/maps?q=Darunday+Manor+Tagbilaran+City&output=embed';
+  f.title='Map: Darunday Manor, Tagbilaran City'; f.loading='lazy'; f.referrerPolicy='no-referrer-when-downgrade';
+  $('#map').appendChild(f); $('#mapFace').style.display='none';
+};
+
+/* pause nothing heavy off-screen: the loom only redraws on scroll */
+})();
+</script>
+</body>
+</html>
